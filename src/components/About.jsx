@@ -4,10 +4,10 @@ import WhiteStar from "./WhiteStar";
 export default function About() {
   return (
     <>
-      <div className="bg-fateh pt-5 mt-5 container-fluid">
+      <div className="bg-fateh pt-5 container-fluid">
         <h1 className="big text-center mb-4 text-white">About</h1>
         <WhiteStar />
-        <div className="container mb-5 p-5">
+        <div className="container p-5">
           <div className="row g-5 mt-5">
             <div className="col-md-3"></div>
             <div className="col-md-3">

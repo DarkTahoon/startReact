@@ -125,8 +125,8 @@ export default function Portofolio() {
               <button onClick={() => hideDiv()} className="btn btn-dark m-5">
                 <i className="fa-solid fa-xmark fa-2xl"></i>
               </button>
-              <div className="d-flex gap-5 justify-content-between align-items-center">
-                <img className="w-25 rounded-4" src={pic} alt="picture" />
+              <div className="d-flex gap-5 justify-content-between align-items-center flex-md-row flex-column">
+                <img className="fix rounded-4" src={pic} alt="picture" />
                 <p className="text-center">
                   Lorem ipsum dolor sit amet, consectetur adipisicing elit.
                   Voluptatum deserunt ad ratione est sapiente veritatis porro!

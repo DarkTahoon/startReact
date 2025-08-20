@@ -3,7 +3,7 @@ import "./Footer.css";
 export default function Footer() {
   return (
     <>
-      <div className="bg-kohly p-5 mt-5 pb-5">
+      <div className="bg-kohly p-5">
         <div className="row mt-5">
           <div className="col-md-4">
             <h1 className="bigger text-white text-center">Location</h1>

@@ -1,13 +1,16 @@
 import React from "react";
 import "./Navbar.css";
+import { Link, NavLink } from "react-router-dom";
+import About from "./About";
+
 export default function Navbar() {
   return (
     <>
       <nav className="navbar navbar-expand-lg bg-kohly">
         <div className="container d-flex justify-content-center">
-          <a className="navbar-brand bigger text-white me-auto" href="#">
+          <Link className="navbar-brand bigger text-white me-auto" to="/">
             Start React
-          </a>
+          </Link>
           <button
             className="navbar-toggler"
             type="button"
@@ -19,22 +22,32 @@ export default function Navbar() {
           >
             <span className="navbar-toggler-icon"></span>
           </button>
-          <div className="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <div
+            className="collapse navbar-collapse justify-content-end"
+            id="navbarNav"
+          >
             <ul className="navbar-nav">
               <li className="nav-item">
-                <a className="nav-link active ms-5 mbig text-white" aria-current="page" href="#">
+                <NavLink
+                  className="nav-link ms-5 m-4 p-3 mbig text-white"
+                  aria-current="page"
+                  to="/Portofolio"
+                >
                   Portofolio
-                </a>
+                </NavLink>
               </li>
               <li className="nav-item">
-                <a className="nav-link ms-5 m-4 p-3 mbig text-white" href="#">
+                <NavLink
+                  className="nav-link ms-5 m-4 p-3 mbig text-white"
+                  to="/About"
+                >
                   About
-                </a>
+                </NavLink>
               </li>
               <li className="nav-item">
-                <a className="nav-link ms-5 m-4 p-3 mbig text-white" href="#">
+                <NavLink className="nav-link ms-5 m-4 p-3 mbig text-white" to="/Contact">
                   Contact
-                </a>
+                </NavLink>
               </li>
             </ul>
           </div>
